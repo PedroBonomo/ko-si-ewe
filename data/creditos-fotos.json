@@ -1,0 +1,57 @@
+{
+  "images/ervas/001-arruda.webp": {
+    "source": "https://www.inaturalist.org/photos/44451285",
+    "observation": "https://www.inaturalist.org/observations/28511906",
+    "author": "no rights reserved",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "match": "Táxon Ruta graveolens; observação com grau de pesquisa. Conferir visualmente.",
+    "herb": "Arruda",
+    "scientific": "Ruta graveolens",
+    "modifications": "Redimensionamento e conversão para WebP, sem recorte intencional."
+  },
+  "images/ervas/002-guine.webp": {
+    "source": "https://www.inaturalist.org/photos/281471123",
+    "observation": "https://www.inaturalist.org/observations/162771473",
+    "author": "(c) Tara Severns, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "match": "Táxon Petiveria alliacea; observação com grau de pesquisa. Conferir visualmente.",
+    "herb": "Guiné",
+    "scientific": "Petiveria alliacea",
+    "modifications": "Redimensionamento e conversão para WebP, sem recorte intencional."
+  },
+  "images/ervas/003-alecrim.webp": {
+    "source": "https://www.inaturalist.org/photos/658125214",
+    "observation": "https://www.inaturalist.org/observations/360662906",
+    "author": "(c) zebedeugalinha, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "match": "Táxon Salvia rosmarinus; observação com grau de pesquisa. Conferir visualmente.",
+    "herb": "Alecrim",
+    "scientific": "Salvia rosmarinus",
+    "modifications": "Redimensionamento e conversão para WebP, sem recorte intencional."
+  },
+  "images/ervas/004-manjericao.webp": {
+    "source": "https://www.inaturalist.org/photos/732303351",
+    "observation": "https://www.inaturalist.org/observations/399156421",
+    "author": "(c) zebedeugalinha, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "match": "Táxon Ocimum basilicum; observação com grau de pesquisa. Conferir visualmente.",
+    "herb": "Manjericão",
+    "scientific": "Ocimum basilicum",
+    "modifications": "Redimensionamento e conversão para WebP, sem recorte intencional."
+  },
+  "images/ervas/008-espada-de-sao-jorge.webp": {
+    "source": "https://www.inaturalist.org/photos/396019899",
+    "observation": "https://www.inaturalist.org/observations/223497256",
+    "author": "no rights reserved",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "match": "Táxon Sansevieria trifasciata; observação com grau de pesquisa. Conferir visualmente.",
+    "herb": "Espada-de-São-Jorge",
+    "scientific": "Dracaena trifasciata",
+    "modifications": "Redimensionamento e conversão para WebP, sem recorte intencional."
+  }
+}
