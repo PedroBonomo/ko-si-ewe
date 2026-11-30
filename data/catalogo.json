@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2.1,
   "herbs": [
     {
       "id": 1,
@@ -17,7 +17,7 @@
         }
       ],
       "domains": "Esu: comunicação e caminhos; Ogum: trabalho e defesa; Oxóssi: matas e conhecimento; Xangô: justiça e firmeza; Iansã: movimento e transformação. Domínios gerais, não efeitos comprovados da planta.",
-      "image": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Ruta_graveolens_jardin_des_plantes.jpg",
       "notes": "",
       "aliases": "Sem outro nome confirmado nesta edição.",
       "classification": "Quente. Elemento, polaridade masculina/feminina e correspondência solar/lunar: não confirmados individualmente.",
@@ -31,7 +31,9 @@
       "mediumship": "Sem aplicação mediúnica específica confirmada; não inferir clarividência ou clariaudiência.",
       "uses": "Passes, firmezas e banhos (registro etnográfico [2]; não reproduzir em casa).",
       "safety": "Fototóxica; não aplicar na pele, ingerir ou queimar.",
-      "evidence": "[2] registra uso ritual e regências em uma casa."
+      "evidence": "[2] registra uso ritual e regências em uma casa.",
+      "imageCredit": "Dinkum · CC0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Ruta_graveolens_jardin_des_plantes.jpg"
     },
     {
       "id": 2,
@@ -81,7 +83,7 @@
         }
       ],
       "domains": "Ogum: trabalho e defesa; Oxóssi: matas e conhecimento; Xangô: justiça e firmeza; Oxum: afeto e prosperidade; Oxalá: fé e paz. Domínios gerais, não efeitos comprovados da planta.",
-      "image": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Rosmarinus_officinalis_-_Rosemary.jpg",
       "notes": "",
       "aliases": "Rosmarinus officinalis (sinônimo)",
       "classification": "Morna. Elemento, polaridade masculina/feminina e correspondência solar/lunar: não confirmados individualmente.",
@@ -95,7 +97,9 @@
       "mediumship": "Sem aplicação mediúnica específica confirmada; não inferir clarividência ou clariaudiência.",
       "uses": "Banhos, passes e defumação [2]; o registro não é protocolo de segurança.",
       "safety": "Óleo essencial puro pode irritar.",
-      "evidence": "[2] registra cinco regências e aplicações rituais."
+      "evidence": "[2] registra cinco regências e aplicações rituais.",
+      "imageCredit": "Zeynel Cebeci · CC BY-SA 4.0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_-_Rosemary.jpg"
     },
     {
       "id": 4,
@@ -497,7 +501,7 @@
         }
       ],
       "domains": "Oxum: afeto e prosperidade. Domínios gerais, não efeitos comprovados da planta.",
-      "image": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/P1.1.2014.jpg",
       "notes": "",
       "aliases": "Sem outro nome confirmado nesta edição.",
       "classification": "Fria específica (proposta). Elemento, polaridade masculina/feminina e correspondência solar/lunar: não confirmados individualmente.",
@@ -511,7 +515,9 @@
       "mediumship": "Sem aplicação mediúnica específica confirmada; não inferir clarividência ou clariaudiência.",
       "uses": "Oferendas [3]; associação a Pombagiras em [2].",
       "safety": "Evitar espinhos e pesticidas.",
-      "evidence": "Cor ritual; associação com oferendas em [3]."
+      "evidence": "Cor ritual; associação com oferendas em [3].",
+      "imageCredit": "Nebula Alchemist · CC0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:P1.1.2014.jpg"
     },
     {
       "id": 17,
