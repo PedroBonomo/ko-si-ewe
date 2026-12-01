@@ -1,0 +1,181 @@
+﻿ficha;erva;nome_cientifico;arquivo;status;observacao;fonte
+1;Arruda;Ruta graveolens;images/ervas/001-arruda.webp;baixada;"Táxon Ruta graveolens; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/44451285
+2;Guiné;Petiveria alliacea;images/ervas/002-guine.webp;baixada;"Táxon Petiveria alliacea; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/281471123
+3;Alecrim;Salvia rosmarinus;images/ervas/003-alecrim.webp;baixada;"Táxon Salvia rosmarinus; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/658125214
+4;Manjericão;Ocimum basilicum;images/ervas/004-manjericao.webp;baixada;"Táxon Ocimum basilicum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/732303351
+5;Alfazema;Lavandula spp.;images/ervas/005-alfazema.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+6;Abre-caminho;Lygodium volubile (hipótese);images/ervas/006-abre-caminho.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+7;Quebra-demanda;Justicia gendarussa (hipótese);images/ervas/007-quebra-demanda.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+8;Espada-de-São-Jorge;Dracaena trifasciata;images/ervas/008-espada-de-sao-jorge.webp;baixada;"Táxon Sansevieria trifasciata; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/396019899
+9;Aroeira-vermelha;Schinus terebinthifolia;images/ervas/009-aroeira-vermelha.webp;baixada;"Táxon Schinus terebinthifolia; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/205024033
+10;Boldo-brasileiro;Coleus barbatus;images/ervas/010-boldo-brasileiro.webp;baixada;"Táxon Coleus barbatus; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/172989932
+11;Colônia;Alpinia zerumbet;images/ervas/011-colonia.webp;baixada;"Táxon Alpinia zerumbet; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/136297047
+12;Macassá;Aeollanthus suaveolens;images/ervas/012-macassa.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+13;Louro;Laurus nobilis;images/ervas/013-louro.webp;baixada;"Táxon Laurus nobilis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/607696784
+14;Canela;Cinnamomum spp.;images/ervas/014-canela.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+15;Rosa-branca;Rosa spp.;images/ervas/015-rosa-branca.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+16;Rosa-vermelha;Rosa spp.;images/ervas/016-rosa-vermelha.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+17;Rosa-rosa;Rosa spp.;images/ervas/017-rosa-rosa.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+18;Rosa-amarela;Rosa spp.;images/ervas/018-rosa-amarela.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+19;Malva-cheirosa;Pelargonium graveolens;images/ervas/019-malva-cheirosa.webp;baixada;"Táxon Pelargonium graveolens; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/175895690
+20;Jasmim;Jasminum spp.;images/ervas/020-jasmim.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+21;Hibisco;Hibiscus rosa-sinensis;images/ervas/021-hibisco.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+22;Manjerona;Origanum majorana;images/ervas/022-manjerona.webp;baixada;"Táxon Origanum majorana; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/28298533
+23;Melissa;Melissa officinalis;images/ervas/023-melissa.webp;baixada;"Táxon Melissa officinalis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/14700785
+24;Erva-doce;Pimpinella anisum;images/ervas/024-erva-doce.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+25;Calêndula;Calendula officinalis;images/ervas/025-calendula.webp;baixada;"Táxon Calendula officinalis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/175864335
+26;Verbena;Verbena officinalis (hipótese);images/ervas/026-verbena.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+27;Cravo-da-índia;Syzygium aromaticum;images/ervas/027-cravo-da-india.webp;baixada;"Táxon Syzygium aromaticum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/440974338
+28;Laranjeira;Citrus × sinensis;images/ervas/028-laranjeira.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+29;Macieira;Malus domestica;images/ervas/029-macieira.webp;baixada;"Táxon Malus domestica; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/55570314
+30;Patchuli;Pogostemon cablin;images/ervas/030-patchuli.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+31;Girassol;Helianthus annuus;images/ervas/031-girassol.webp;baixada;"Táxon Helianthus annuus; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/98056702
+32;Gengibre;Zingiber officinale;images/ervas/032-gengibre.webp;baixada;"Táxon Zingiber officinale; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/561871781
+33;Noz-moscada;Myristica fragrans;images/ervas/033-noz-moscada.webp;baixada;"Táxon Myristica fragrans; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/249499847
+34;Pitangueira;Eugenia uniflora;images/ervas/034-pitangueira.webp;baixada;"Táxon Eugenia uniflora; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/171679471
+35;Cafeeiro;Coffea arabica;images/ervas/035-cafeeiro.webp;baixada;"Táxon Coffea arabica; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/389190697
+36;Hortelã;Mentha spp.;images/ervas/036-hortela.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+37;Levante;Mentha spp. (hipótese);images/ervas/037-levante.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+38;Cana-de-açúcar;Saccharum officinarum;images/ervas/038-cana-de-acucar.webp;baixada;"Táxon Saccharum officinarum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/46755500
+39;Romãzeira;Punica granatum;images/ervas/039-romazeira.webp;baixada;"Táxon Punica granatum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/246755925
+40;Milho;Zea mays;images/ervas/040-milho.webp;baixada;"Táxon Zea mays; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/231734941
+41;Dinheiro-em-penca;Callisia repens;images/ervas/041-dinheiro-em-penca.webp;baixada;"Táxon Callisia repens; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/154245279
+42;Camélia;Camellia japonica;images/ervas/042-camelia.webp;baixada;"Táxon Camellia japonica; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/3190034
+43;Carapiá;Dorstenia spp.;images/ervas/043-carapia.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+44;Salsinha;Petroselinum crispum;images/ervas/044-salsinha.webp;baixada;"Táxon Petroselinum crispum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/323258699
+45;Folha-da-fortuna;Kalanchoe pinnata;images/ervas/045-folha-da-fortuna.webp;baixada;"Táxon Kalanchoe pinnata; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/463743450
+46;Anis-estrelado;Illicium verum;images/ervas/046-anis-estrelado.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+47;Artemísia;Artemisia vulgaris;images/ervas/047-artemisia.webp;baixada;"Táxon Artemisia vulgaris; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/54094268
+48;Sálvia;Salvia officinalis;images/ervas/048-salvia.webp;baixada;"Táxon Salvia officinalis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/170747
+49;Sândalo;Santalum album;images/ervas/049-sandalo.webp;baixada;"Táxon Santalum album; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/176358561
+50;Mirra;Commiphora myrrha;images/ervas/050-mirra.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+51;Olíbano;Boswellia spp.;images/ervas/051-olibano.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+52;Benjoim;Styrax spp.;images/ervas/052-benjoim.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+53;Cipó-prata;Banisteriopsis argyrophylla (hipótese);images/ervas/053-cipo-prata.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+54;Cipó-caboclo;Davilla spp. (hipótese);images/ervas/054-cipo-caboclo.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+55;Erva-de-Santa-Luzia;Euphorbia hirta (hipótese);images/ervas/055-erva-de-santa-luzia.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+56;Obi;Cola acuminata / Cola nitida;images/ervas/056-obi.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+57;Angélica;Angelica archangelica;images/ervas/057-angelica.webp;baixada;"Táxon Angelica archangelica; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/484169897
+58;Camomila;Matricaria chamomilla;images/ervas/058-camomila.webp;baixada;"Táxon Matricaria chamomilla; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/709497501
+59;Lótus;Nelumbo nucifera;images/ervas/059-lotus.webp;baixada;"Táxon Nelumbo nucifera; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/610788907
+60;Cipreste;Cupressus sempervirens;images/ervas/060-cipreste.webp;baixada;"Táxon Cupressus sempervirens; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/687051362
+61;Peregum-verde;Dracaena fragrans;images/ervas/061-peregum-verde.webp;baixada;"Táxon Dracaena fragrans; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/31360378
+62;Peregum-roxo;Cordyline fruticosa;images/ervas/062-peregum-roxo.webp;baixada;"Táxon Cordyline fruticosa; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/457202992
+63;Pinhão-roxo;Jatropha gossypiifolia;images/ervas/063-pinhao-roxo.webp;baixada;"Táxon Jatropha gossypiifolia; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/270902494
+64;Eucalipto;Eucalyptus spp.;images/ervas/064-eucalipto.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+65;Alho;Allium sativum;images/ervas/065-alho.webp;baixada;"Táxon Allium sativum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/43390911
+66;Para-raio;Melia azedarach (hipótese não validada);images/ervas/066-para-raio.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+67;Dandá-da-costa;Cyperus rotundus (hipótese);images/ervas/067-danda-da-costa.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+68;Comigo-ninguém-pode;Dieffenbachia spp.;images/ervas/068-comigo-ninguem-pode.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+69;Espada-de-Iansã;Dracaena trifasciata (cultivar);images/ervas/069-espada-de-iansa.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+70;Lança-de-Ogum;Dracaena angolensis;images/ervas/070-lanca-de-ogum.webp;baixada;"Táxon Sansevieria cylindrica; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/459458934
+71;Bambu;Bambusa spp.;images/ervas/071-bambu.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+72;Picão-preto;Bidens pilosa;images/ervas/072-picao-preto.webp;baixada;"Táxon Bidens pilosa; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/169977270
+73;Erva-de-bicho;Persicaria spp.;images/ervas/073-erva-de-bicho.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+74;Cebola;Allium cepa;images/ervas/074-cebola.webp;baixada;"Táxon Allium cepa; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/349705823
+75;Pimenta-malagueta;Capsicum frutescens;images/ervas/075-pimenta-malagueta.webp;baixada;"Táxon Capsicum frutescens; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/11742295
+76;Capim-limão;Cymbopogon citratus;images/ervas/076-capim-limao.webp;baixada;"Táxon Cymbopogon citratus; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/202250259
+77;Alfavaca-cravo;Ocimum gratissimum;images/ervas/077-alfavaca-cravo.webp;baixada;"Táxon Ocimum gratissimum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/673123594
+78;Malva;Malva sylvestris;images/ervas/078-malva.webp;baixada;"Táxon Malva sylvestris; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/119294161
+79;Macela;Achyrocline satureioides;images/ervas/079-macela.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+80;Sabugueiro;Sambucus australis;images/ervas/080-sabugueiro.webp;baixada;"Táxon Sambucus australis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/751018054
+81;Mulungu;Erythrina spp.;images/ervas/081-mulungu.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+82;Saião;Kalanchoe brasiliensis (hipótese);images/ervas/082-saiao.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+83;Algodoeiro;Gossypium spp.;images/ervas/083-algodoeiro.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+84;Cavalinha;Equisetum arvense e afins;images/ervas/084-cavalinha.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+85;Erva-cidreira-brasileira;Lippia alba;images/ervas/085-erva-cidreira-brasileira.webp;baixada;"Táxon Lippia alba; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/64897308
+86;Poejo;Mentha pulegium;images/ervas/086-poejo.webp;baixada;"Táxon Mentha pulegium; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/607923121
+87;Tomilho;Thymus vulgaris;images/ervas/087-tomilho.webp;baixada;"Táxon Thymus vulgaris; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/61200716
+88;Manjericão-roxo;Ocimum basilicum (cultivar);images/ervas/088-manjericao-roxo.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+89;Babosa;Aloe vera;images/ervas/089-babosa.webp;baixada;"Táxon Aloe vera; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/197889190
+90;Mil-folhas;Achillea millefolium;images/ervas/090-mil-folhas.webp;baixada;"Táxon Achillea millefolium; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/391805083
+91;Akokô;Newbouldia laevis;images/ervas/091-akoko.webp;baixada;"Táxon Newbouldia laevis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/474524974
+92;Jurema-branca;Mimosa verrucosa (entre outras);images/ervas/092-jurema-branca.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+93;Jurema-preta;Mimosa tenuiflora;images/ervas/093-jurema-preta.webp;baixada;"Táxon Mimosa tenuiflora; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/142882610
+94;Lírio-do-brejo;Hedychium coronarium;images/ervas/094-lirio-do-brejo.webp;baixada;"Táxon Hedychium coronarium; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/209791650
+95;Cana-do-brejo;Costus spiralis e afins;images/ervas/095-cana-do-brejo.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+96;Gameleira-branca;Ficus gomelleira;images/ervas/096-gameleira-branca.webp;baixada;"Táxon Ficus gomelleira; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/266981964
+97;Mariô;Elaeis guineensis;images/ervas/097-mario.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+98;Oriri;Peperomia pellucida;images/ervas/098-oriri.webp;baixada;"Táxon Peperomia pellucida; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/175935835
+99;Beldroega;Portulaca oleracea;images/ervas/099-beldroega.webp;baixada;"Táxon Portulaca oleracea; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/698717123
+100;Parietária;Parietaria spp.;images/ervas/100-parietaria.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+101;Orobô;Garcinia kola;images/ervas/101-orobo.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+102;Manacá-de-cheiro;Brunfelsia spp.;images/ervas/102-manaca-de-cheiro.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+103;Quaresmeira;Pleroma granulosum;images/ervas/103-quaresmeira.webp;baixada;"Táxon Pleroma granulosum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/266824096
+104;Lágrima-de-Nossa-Senhora;Coix lacryma-jobi;images/ervas/104-lagrima-de-nossa-senhora.webp;baixada;"Táxon Coix lacryma-jobi; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/154821233
+105;Pimenta-da-costa;Aframomum melegueta;images/ervas/105-pimenta-da-costa.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+106;Assa-peixe;Vernonanthura polyanthes;images/ervas/106-assa-peixe.webp;baixada;"Táxon Vernonanthura polyanthes; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/508329633
+107;Alecrim-do-campo;Baccharis dracunculifolia;images/ervas/107-alecrim-do-campo.webp;baixada;"Táxon Baccharis dracunculifolia; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/256808326
+108;Alfazema-de-caboclo;Mesosphaerum suaveolens (hipótese);images/ervas/108-alfazema-de-caboclo.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+109;Carqueja;Baccharis trimera;images/ervas/109-carqueja.webp;baixada;"Táxon Baccharis trimera; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/115775160
+110;Guaco;Mikania glomerata / Mikania laevigata;images/ervas/110-guaco.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+111;Quebra-pedra;Phyllanthus spp.;images/ervas/111-quebra-pedra.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+112;Avenca;Adiantum spp.;images/ervas/112-avenca.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+113;Barba-de-velho;Tillandsia usneoides;images/ervas/113-barba-de-velho.webp;baixada;"Táxon Tillandsia usneoides; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/60684119
+114;Fumo;Nicotiana tabacum;images/ervas/114-fumo.webp;baixada;"Táxon Nicotiana tabacum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/557740355
+115;Espinheira-santa;Monteverdia ilicifolia;images/ervas/115-espinheira-santa.webp;baixada;"Táxon Maytenus ilicifolia; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/199470574
+116;São-gonçalinho;Casearia sylvestris;images/ervas/116-sao-goncalinho.webp;baixada;"Táxon Casearia sylvestris; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/410400326
+117;Chapéu-de-couro;Echinodorus grandiflorus e afins;images/ervas/117-chapeu-de-couro.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+118;Jurubeba;Solanum paniculatum;images/ervas/118-jurubeba.webp;baixada;"Táxon Solanum paniculatum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/111709816
+119;Mastruz;Dysphania ambrosioides;images/ervas/119-mastruz.webp;baixada;"Táxon Dysphania ambrosioides; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/549852856
+120;Samambaia;Nephrolepis spp. (exemplo);images/ervas/120-samambaia.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+121;Mangueira;Mangifera indica;images/ervas/121-mangueira.webp;baixada;"Táxon Mangifera indica; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/30269758
+122;Goiabeira;Psidium guajava;images/ervas/122-goiabeira.webp;baixada;"Táxon Psidium guajava; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/259834166
+123;Abacateiro;Persea americana;images/ervas/123-abacateiro.webp;baixada;"Táxon Persea americana; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/453334521
+124;Amoreira;Morus spp.;images/ervas/124-amoreira.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+125;Amendoeira-da-praia;Terminalia catappa;images/ervas/125-amendoeira-da-praia.webp;baixada;"Táxon Terminalia catappa; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/471687408
+126;Limoeiro;Citrus × limon e afins;images/ervas/126-limoeiro.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+127;Ipê-roxo;Handroanthus impetiginosus e afins;images/ervas/127-ipe-roxo.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+128;Cedro;Cedrela fissilis / Cedrela odorata;images/ervas/128-cedro.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+129;Angico;Anadenanthera colubrina;images/ervas/129-angico.webp;baixada;"Táxon Anadenanthera colubrina; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/547379762
+130;Barbatimão;Stryphnodendron adstringens;images/ervas/130-barbatimao.webp;baixada;"Táxon Stryphnodendron adstringens; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/100068895
+131;Copaíba;Copaifera spp.;images/ervas/131-copaiba.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+132;Andiroba;Carapa guianensis;images/ervas/132-andiroba.webp;baixada;"Táxon Carapa guianensis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/374765174
+133;Pata-de-vaca;Bauhinia forficata e afins;images/ervas/133-pata-de-vaca.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+134;Mutamba;Guazuma ulmifolia;images/ervas/134-mutamba.webp;baixada;"Táxon Guazuma ulmifolia; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/183188611
+135;Cajueiro;Anacardium occidentale;images/ervas/135-cajueiro.webp;baixada;"Táxon Anacardium occidentale; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/250741175
+136;Pichuri;Licaria puchury-major;images/ervas/136-pichuri.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+137;Dama-da-noite;Cestrum nocturnum;images/ervas/137-dama-da-noite.webp;baixada;"Táxon Cestrum nocturnum; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/488535003
+138;Lírio-branco;Lilium spp.;images/ervas/138-lirio-branco.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+139;Margarida;Leucanthemum spp. e afins;images/ervas/139-margarida.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+140;Amor-agarradinho;Antigonon leptopus;images/ervas/140-amor-agarradinho.webp;baixada;"Táxon Antigonon leptopus; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/25523008
+141;Trapoeraba-roxa;Tradescantia pallida;images/ervas/141-trapoeraba-roxa.webp;baixada;"Táxon Tradescantia pallida; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/417197743
+142;Catinga-de-mulata;Tanacetum vulgare (hipótese);images/ervas/142-catinga-de-mulata.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+143;Tanchagem;Plantago major;images/ervas/143-tanchagem.webp;baixada;"Táxon Plantago major; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/205592455
+144;Sete-sangrias;Cuphea carthagenensis;images/ervas/144-sete-sangrias.webp;baixada;"Táxon Cuphea carthagenensis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/35556936
+145;Bardana;Arctium lappa;images/ervas/145-bardana.webp;baixada;"Táxon Arctium lappa; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/20277177
+146;Dente-de-leão;Taraxacum officinale;images/ervas/146-dente-de-leao.webp;baixada;"Táxon Taraxacum officinale; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/464238758
+147;Funcho;Foeniculum vulgare;images/ervas/147-funcho.webp;baixada;"Táxon Foeniculum vulgare; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/728691608
+148;Capuchinha;Tropaeolum majus;images/ervas/148-capuchinha.webp;baixada;"Táxon Tropaeolum majus; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/155042909
+149;Imburana;Amburana cearensis;images/ervas/149-imburana.webp;baixada;"Táxon Amburana cearensis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/22350693
+150;Buchinha-do-norte;Luffa operculata;images/ervas/150-buchinha-do-norte.webp;sem_foto;"Nenhuma foto compatível encontrada; conferir nome e licença.";
+151;Urucum;Bixa orellana;images/ervas/151-urucum.webp;baixada;"Táxon Bixa orellana; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/209978473
+152;Mamona;Ricinus communis;images/ervas/152-mamona.webp;baixada;"Táxon Ricinus communis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/183513208
+153;Embaúba;Cecropia spp.;images/ervas/153-embauba.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+154;Bananeira;Musa spp.;images/ervas/154-bananeira.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+155;Gravioleira;Annona muricata;images/ervas/155-gravioleira.webp;baixada;"Táxon Annona muricata; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/38100435
+156;Orégano;Origanum vulgare;images/ervas/156-oregano.webp;baixada;"Táxon Origanum vulgare; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/387896449
+157;Maracujazeiro;Passiflora edulis;images/ervas/157-maracujazeiro.webp;baixada;"Táxon Passiflora edulis; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/148725114
+158;Breu-branco;Protium heptaphyllum e afins;images/ervas/158-breu-branco.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+159;Cordão-de-frade;Leonotis nepetifolia;images/ervas/159-cordao-de-frade.webp;baixada;"Táxon Leonotis nepetifolia; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/94314367
+160;Capeba;Piper umbellatum / Piper peltatum;images/ervas/160-capeba.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+161;Maravilha;Mirabilis jalapa;images/ervas/161-maravilha.webp;baixada;"Táxon Mirabilis jalapa; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/249554242
+162;Batata-doce;Ipomoea batatas;images/ervas/162-batata-doce.webp;baixada;"Táxon Ipomoea batatas; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/46541834
+163;Pau-d'alho;Gallesia integrifolia;images/ervas/163-pau-d-alho.webp;baixada;"Táxon Gallesia integrifolia; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/49858333
+164;Eucalipto-limão;Corymbia citriodora;images/ervas/164-eucalipto-limao.webp;baixada;"Táxon Corymbia citriodora; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/178871348
+165;Ingazeiro;Inga spp.;images/ervas/165-ingazeiro.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+166;Erva-tostão;Boerhavia diffusa;images/ervas/166-erva-tostao.webp;baixada;"Táxon Boerhavia diffusa; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/324139112
+167;Ora-pro-nóbis;Pereskia aculeata;images/ervas/167-ora-pro-nobis.webp;baixada;"Táxon Pereskia aculeata; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/246691162
+168;Jatobá;Hymenaea courbaril;images/ervas/168-jatoba.webp;baixada;"Táxon Hymenaea courbaril; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/632363123
+169;Jabuticabeira;Plinia spp.;images/ervas/169-jabuticabeira.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+170;Açafrão-da-terra;Curcuma longa;images/ervas/170-acafrao-da-terra.webp;baixada;"Táxon Curcuma longa; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/215414225
+171;Losna;Artemisia absinthium;images/ervas/171-losna.webp;baixada;"Táxon Artemisia absinthium; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/423245694
+172;Gervão;Stachytarpheta spp.;images/ervas/172-gervao.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+173;Ipê-amarelo;Handroanthus spp.;images/ervas/173-ipe-amarelo.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+174;Coqueiro;Cocos nucifera;images/ervas/174-coqueiro.webp;baixada;"Táxon Cocos nucifera; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/103610074
+175;Feijão-guandu;Cajanus cajan;images/ervas/175-feijao-guandu.webp;baixada;"Táxon Cajanus cajan; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/462833644
+176;Murici;Byrsonima sericea e afins;images/ervas/176-murici.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+177;Jambolão;Syzygium cumini;images/ervas/177-jambolao.webp;baixada;"Táxon Syzygium cumini; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/112971824
+178;Erva-de-Xangô;Miconia calvescens (hipótese regional);images/ervas/178-erva-de-xango.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
+179;Capim-pé-de-galinha;Eleusine indica;images/ervas/179-capim-pe-de-galinha.webp;baixada;"Táxon Eleusine indica; observação com grau de pesquisa. Conferir visualmente.";https://www.inaturalist.org/photos/585245553
+180;Mostarda;Brassica rapa e afins;images/ervas/180-mostarda.webp;revisao_manual;"Nome ambíguo, variedade ou parte ritual; indicar espécie confirmada ou página de fotografia no Wikimedia Commons.";
