@@ -1,96 +1,116 @@
-
 const MODEL = "@cf/google/gemma-4-26b-a4b-it";
+
+function json(data, status = 200) {
+    return Response.json(data, {
+        status,
+        headers: {
+            "Cache-Control": "no-store"
+        }
+    });
+}
 
 export default {
     async fetch(request, env) {
         const url = new URL(request.url);
 
-        // Teste do banco de dados
+        // Status da infraestrutura
         if (url.pathname === "/api/status") {
             try {
                 await env.DB.prepare("SELECT 1").first();
 
-                return Response.json({
+                return json({
                     status: "online",
                     database: "conectado",
-                    ai_binding: Boolean(env.AI)
+                    ai_binding: Boolean(env.AI),
+                    modelo: MODEL
                 });
             } catch {
-                return Response.json({
+                return json({
                     status: "erro",
                     database: "indisponivel"
-                }, { status: 503 });
+                }, 503);
             }
         }
 
-        // Teste temporário da inteligência artificial
-        if (url.pathname === "/api/ia/teste") {
+        // Consulta do catálogo no D1
+        if (url.pathname === "/api/catalogo") {
 
-            if (request.method === "GET") {
-                return new Response(
-                    `<html lang="pt-BR">
-                    <meta charset="utf-8">
-                    <h2>Teste do Workers AI</h2>
-                    <form method="POST">
-                        <button>Executar teste da IA</button>
-                    </form></html>`,
-                    {
-                        headers: {
-                            "Content-Type": "text/html; charset=utf-8",
-                            "Cache-Control": "no-store"
-                        }
-                    }
-                );
-            }
-
-            if (request.method !== "POST") {
-                return new Response("Método não permitido", {
-                    status: 405
-                });
-            }
-
-            if (request.headers.get("Origin") !== url.origin) {
-                return new Response("Acesso negado", {
-                    status: 403
-                });
+            if (request.method !== "GET") {
+                return json({
+                    erro: "Método não permitido"
+                }, 405);
             }
 
             try {
-                const resultado = await env.AI.run(MODEL, {
-                    messages: [
-                        {
-                            role: "user",
-                            content: "Responda em português com uma frase curta confirmando que a inteligência artificial do site O Axé das Folhas está funcionando."
-                        }
-                    ],
-                    max_completion_tokens: 256,
-                    temperature: 0.2
-                });
+                const [ervas, banhos, defumacoes] =
+                    await Promise.all([
+                        env.DB.prepare(
+                            "SELECT dados_json FROM ervas ORDER BY id"
+                        ).all(),
 
-                const resposta =
-                    resultado.choices?.[0]?.message?.content
-                    ?? resultado.response;
+                        env.DB.prepare(
+                            "SELECT dados_json FROM banhos ORDER BY id"
+                        ).all(),
 
-                if (typeof resposta !== "string" || !resposta.trim()) {
-                    throw new Error("Resposta textual vazia");
+                        env.DB.prepare(
+                            "SELECT dados_json FROM defumacoes ORDER BY id"
+                        ).all()
+                    ]);
+
+                const herbs = ervas.results.map(
+                    item => JSON.parse(item.dados_json)
+                );
+
+                const baths = banhos.results.map(
+                    item => JSON.parse(item.dados_json)
+                );
+
+                const smokes = defumacoes.results.map(
+                    item => JSON.parse(item.dados_json)
+                );
+
+                if (url.searchParams.get("resumo") === "1") {
+                    return json({
+                        status: "online",
+                        fonte: "Cloudflare D1",
+                        ervas: herbs.length,
+                        banhos: baths.length,
+                        defumacoes: smokes.length
+                    });
                 }
 
-                return Response.json({
-                    status: "online",
-                    modelo: MODEL,
-                    resposta
-                }, {
-                    headers: { "Cache-Control": "no-store" }
+                const arquivo = await env.ASSETS.fetch(
+                    new Request(
+                        new URL("/data/catalogo.json", url)
+                    )
+                );
+
+                if (!arquivo.ok) {
+                    throw new Error("Catálogo auxiliar indisponível");
+                }
+
+                const catalogo = await arquivo.json();
+
+                return json({
+                    ...catalogo,
+                    herbs,
+                    baths,
+                    smokes,
+                    fonte: "Cloudflare D1"
                 });
 
             } catch (error) {
-                console.error("Erro Workers AI:", error);
+                console.error("Erro no catálogo:", error);
 
-                return Response.json({
+                return json({
                     status: "erro",
-                    mensagem: "Falha ao executar o modelo de IA"
-                }, { status: 502 });
+                    mensagem: "Não foi possível consultar o catálogo"
+                }, 503);
             }
+        }
+
+        if (url.pathname.startsWith("/api/")) {
+            return json({ erro: "Rota não encontrada" }, 404);
         }
 
         return env.ASSETS.fetch(request);
