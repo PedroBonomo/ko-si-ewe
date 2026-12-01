@@ -15,5 +15,8 @@
       "database_name": "ko-si-ewe-db",
       "database_id": "6883e781-a891-436f-8055-9a1fb65eb0c6"
     }
-  ]
+  ],
+  "ai": {
+    "binding": "AI"
+  }
 }
