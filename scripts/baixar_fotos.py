@@ -156,7 +156,7 @@ def main():
     (data/'creditos-fotos.js').write_text('window.CREDITOS_FOTOS = '+json.dumps(credits,ensure_ascii=True)+';\n',encoding='utf-8')
     with (data/'relatorio-fotos.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.DictWriter(f,fieldnames=['ficha','erva','nome_cientifico','arquivo','status','observacao','fonte'],delimiter=';');w.writeheader();w.writerows(rows)
-    install_ui(root,a,i)
+    # A interface já carrega os créditos; o importador não modifica HTML ou JavaScript.
     summary=f"Novas fotos: {downloaded} / {len(herbs)} fichas. Fotos locais com créditos: {sum((root/p).exists() for p in credits)}. Confira data/relatorio-fotos.csv e revise visualmente antes de publicar."
     print(summary,flush=True)
     import os
