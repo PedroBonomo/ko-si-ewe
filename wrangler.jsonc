@@ -2,7 +2,18 @@
   "name": "ko-si-ewe",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
+  "preview_urls": false,
+  "main": "src/index.js",
   "assets": {
-    "directory": "./dist"
-  }
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ko-si-ewe-db",
+      "database_id": "6883e781-a891-436f-8055-9a1fb65eb0c6"
+    }
+  ]
 }
